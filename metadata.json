@@ -1,0 +1,6 @@
+{
+  "name": "Our Journey",
+  "description": "A private, beautiful, and romantic relationship journal, challenge tracker, and wish list for couples to build and celebrate their lives together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

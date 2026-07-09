@@ -1,0 +1,413 @@
+{
+  "settings": {
+    "anniversaryDate": "2025-06-15",
+    "user1": {
+      "id": "partner1",
+      "username": "partner1",
+      "name": "Alex",
+      "avatar": ""
+    },
+    "user2": {
+      "id": "partner2",
+      "username": "partner2",
+      "name": "Emma",
+      "avatar": ""
+    },
+    "user1Birthday": "1998-11-20",
+    "user2Birthday": "1999-05-14"
+  },
+  "passwords": {
+    "partner1": "$2b$08$DXMxUG29lQ0A93dFR1iEBe1jTEDtiect9FBE1qZtYWGyu8oqQp17m",
+    "partner2": "$2b$08$QzV79kNLqbh1nJQyk1L.zOitAPZ4IOlgpSF.Zl5TztV1iKZkLWrm6"
+  },
+  "challenges": [
+    {
+      "id": 1,
+      "text": "Take a walk without your phones and just talk.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 2,
+      "text": "Watch the sunrise together and enjoy the quiet.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 3,
+      "text": "Cook a meal as a team and make it fun.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 4,
+      "text": "Create a shared bucket list for the future.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 5,
+      "text": "Have a picnic in a park or by the water.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 6,
+      "text": "Ask each other questions you've never asked before.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 7,
+      "text": "Learn a new skill together.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 8,
+      "text": "Visit a place neither of you has been to.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 9,
+      "text": "Write each other a heartfelt letter.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 10,
+      "text": "Go stargazing and talk about your dreams.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 11,
+      "text": "Take random photos of each other throughout the day.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 12,
+      "text": "Build a playlist that tells your story.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 13,
+      "text": "Try a new restaurant or cuisine.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 14,
+      "text": "Spend a day saying yes to new experiences.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 15,
+      "text": "Read the same book and discuss it.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 16,
+      "text": "Volunteer together for a cause you care about.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 17,
+      "text": "Plan a future trip, even if it's just for fun.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 18,
+      "text": "Recreate your first date.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 19,
+      "text": "Share your biggest goals and fears.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 20,
+      "text": "Take a dance class together.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 21,
+      "text": "Have a coffee date with no distractions.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 22,
+      "text": "Watch your favorite childhood movies.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 23,
+      "text": "Start a small project together.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 24,
+      "text": "Explore your city like tourists.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 25,
+      "text": "Go on a road trip with no strict plan.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 26,
+      "text": "Create a vision board as a couple.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 27,
+      "text": "Learn each other's love language.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 28,
+      "text": "Spend an evening talking about your happiest memories.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 29,
+      "text": "Try something that scares both of you a little.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 30,
+      "text": "Take turns planning surprise dates.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 31,
+      "text": "Exercise together and motivate each other.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 32,
+      "text": "Share what you're grateful for about each other.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 33,
+      "text": "Watch the sunset and reflect on life.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 34,
+      "text": "Build a tradition that's uniquely yours.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 35,
+      "text": "Have a deep conversation about your future.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 36,
+      "text": "Support each other's personal goals.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 37,
+      "text": "Go somewhere beautiful and leave your phones away.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 38,
+      "text": "Celebrate small wins together.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 39,
+      "text": "Learn how each other handles stress.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 40,
+      "text": "Make a list of things you want to accomplish together.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 41,
+      "text": "Spend a day focused entirely on quality time.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 42,
+      "text": "Create a scrapbook of your memories.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 43,
+      "text": "Try a hobby neither of you has done before.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 44,
+      "text": "Share lessons you've learned from past challenges.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 45,
+      "text": "Visit a museum, gallery, or cultural event.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 46,
+      "text": "Practice being fully present with each other.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 47,
+      "text": "Talk about the life you want to build together.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 48,
+      "text": "Laugh more, even at silly things.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 49,
+      "text": "Choose kindness during disagreements.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    },
+    {
+      "id": 50,
+      "text": "Remind each other often why you chose one another.",
+      "completed": false,
+      "completedBy": null,
+      "completedAt": null
+    }
+  ],
+  "wishList": [
+    {
+      "id": "wish-1",
+      "title": "Hot air balloon ride",
+      "description": "Floating up high above the hills at sunrise, looking out at the world holding hands.",
+      "status": "Wish",
+      "createdBy": "Alex",
+      "createdAt": "2026-07-09T12:50:01.894Z"
+    }
+  ],
+  "bucketList": [
+    {
+      "id": "bucket-1",
+      "title": "Visit Paris",
+      "description": "See the Eiffel Tower lit up at night and walk along the Seine River.",
+      "category": "Countries to visit",
+      "completed": false,
+      "createdBy": "Emma",
+      "createdAt": "2026-07-09T12:50:01.895Z"
+    }
+  ],
+  "memories": [
+    {
+      "id": "mem-1",
+      "photo": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1000&auto=format&fit=crop",
+      "caption": "The start of Our Journey. Excited for all the things we'll experience together! ❤️",
+      "date": "2026-07-08",
+      "createdBy": "System"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "message": "Hey love! I'm so glad we have this little corner just for us. Here's to completing all 50 challenges! ❤️",
+      "sender": "Alex",
+      "createdAt": "2026-07-09T12:50:01.895Z"
+    }
+  ]
+}
